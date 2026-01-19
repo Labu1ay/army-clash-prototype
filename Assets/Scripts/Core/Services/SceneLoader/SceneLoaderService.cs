@@ -17,8 +17,11 @@ namespace ArmyClash.Core.Services.SceneLoader
       _loadingCurtainProvider = loadingCurtainProvider;
     }
 
-    public void Load(string name, Action callback = null) => 
-      _loadingCurtainProvider.Show( action: () => LoadSceneAsync(name, callback).Forget());
+    public async UniTask Load(string name, float delayBeforeLoad = 0f, Action callback = null)
+    {
+      await UniTask.Delay(TimeSpan.FromSeconds(delayBeforeLoad));
+      _loadingCurtainProvider.Show(action: () => LoadSceneAsync(name, callback).Forget());
+    }
 
     private async UniTaskVoid LoadSceneAsync(string nextScene, Action callback = null)
     {

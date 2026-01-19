@@ -5,7 +5,7 @@ namespace ArmyClash.Core.Services.CurtainProvider
 {
   public interface ILoadingCurtainProvider
   {
-    UniTaskVoid Show(float fadeDuration = 1f, Action action = null);
-    void Hide(float duration = 1f, Action action = null);
+    UniTaskVoid Show(float fadeDuration = 0.2f, Action action = null);
+    void Hide(float duration = 0.2f, Action action = null);
   }
 }

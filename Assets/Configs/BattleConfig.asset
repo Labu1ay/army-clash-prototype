@@ -194,7 +194,7 @@ MonoBehaviour:
       Entry: 8
       Data: 
   <UnitsPerTeam>k__BackingField: 20
-  <RandomSeed>k__BackingField: 12345
+  <RandomSeed>k__BackingField: 2
   <StoppingDistance>k__BackingField: 1.5
   <SpawnLineSpacing>k__BackingField: 15
   <UnitSpacing>k__BackingField: 2

@@ -17,8 +17,7 @@ namespace ArmyClash.Core
     private void Start()
     {
       Application.targetFrameRate = 60;
-      
-      _sceneLoaderService.Load(Constants.GAME_SCENE_NAME);
+      _sceneLoaderService.Load(Constants.MENU_SCENE_NAME);
     }
   }
 }

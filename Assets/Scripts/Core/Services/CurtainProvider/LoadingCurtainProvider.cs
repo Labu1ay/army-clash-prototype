@@ -21,13 +21,13 @@ namespace ArmyClash.Core.Services.CurtainProvider
       _diContainer = diContainer;
     }
 
-    public async UniTaskVoid Show(float fadeDuration = 1f, Action action = null)
+    public async UniTaskVoid Show(float fadeDuration = 0.2f, Action action = null)
     {
       _curtain ??= await _assetService.Instantiate<LoadingCurtain>(CURTAIN_PATH, _diContainer);
       _curtain.Show(fadeDuration, action);
     }
 
-    public void Hide(float duration = 1f, Action action = null)
+    public void Hide(float duration = 0.2f, Action action = null)
     {
       _curtain?.Hide(duration, action);
     }

@@ -1,9 +1,10 @@
 ﻿using System;
+using Cysharp.Threading.Tasks;
 
 namespace ArmyClash.Core.Services.SceneLoader
 {
   public interface ISceneLoaderService {
     string ActiveSceneName { get; }
-    void Load(string name, Action callback = null);
+    UniTask Load(string name, float delayBeforeLoad = 0f, Action callback = null);
   }
 }
