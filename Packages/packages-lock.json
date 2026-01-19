@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.scellecs.morpeh": {
+      "version": "https://github.com/scellecs/morpeh.git?path=Scellecs.Morpeh",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "7bcaf7845e667e9aec397ad97911ba2c5a28a296"
+    },
     "com.unity.burst": {
       "version": "1.8.21",
       "depth": 1,
